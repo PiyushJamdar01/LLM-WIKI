@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Generated files
+*.log
+*.pyc
+
+# Temporary files
+.DS_Store
+
+
+# Lambda deployment build artifacts
+lambda_package/
+lambda_package_linux/
+lambda-deployment.zip

@@ -1,0 +1,7 @@
+streamlit
+langchain-groq
+langchain-core
+langchain-openai
+python-dotenv
+requests
+boto3
